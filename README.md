@@ -284,6 +284,9 @@ Publish the website in the given URL.
 ```
 ## OUTPUT:
 
+<img width="1862" height="887" alt="Screenshot 2026-12-03 131249" src="https://github.com/user-attachments/assets/29f2b21f-b01e-4e87-bb75-30f074e7daad" />
+<img width="1847" height="885" alt="Screenshot 2026-12-03 131238" src="https://github.com/user-attachments/assets/5427225c-3058-4ecb-b5d0-9b875532ed8d" />
+<img width="1887" height="916" alt="Screenshot 2026-12-03 131227" src="https://github.com/user-attachments/assets/89754b63-3b57-4872-8ce7-65564b4a7316" />
 
 ## RESULT:
 The program for designing software company website using HTML and CSS is completed successfully.
